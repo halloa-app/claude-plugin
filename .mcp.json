@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "halloa": {
+      "type": "http",
+      "url": "https://mcp.halloa.app/mcp"
+    }
+  }
+}

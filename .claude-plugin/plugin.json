@@ -1,0 +1,13 @@
+{
+  "name": "halloa",
+  "displayName": "Halloa",
+  "version": "0.1.0",
+  "description": "Ask about your Halloa number, texts, contacts and travel eSIM data. Read-only: it can't send, call, buy or change anything.",
+  "author": { "name": "Halloa", "url": "https://www.halloa.app" },
+  "homepage": "https://www.halloa.app",
+  "license": "MIT",
+  "keywords": ["phone", "sms", "esim", "travel", "contacts"],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.halloa.app/privacy",
+  "termsOfServiceUrl": "https://www.halloa.app/terms"
+}
