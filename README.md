@@ -6,7 +6,7 @@ This plugin connects Claude to your own Halloa account and adds three skills. It
 
 ## Before you start
 
-- You need a Halloa account that is already set up in the Halloa app.
+- You need a Halloa account. If you don't have one, you can create it on the page that opens when you connect.
 - You must be the owner of the space you connect.
 
 ## Connect
